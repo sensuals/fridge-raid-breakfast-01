@@ -1,14 +1,15 @@
 import os
 
-ENTRY = """Crispy Pea, Soft Egg & Garlicky Yogurt Toast
-Serves 1, 9 minutes, one pan.
-Ingredients: 1 thick slice bread; 3 eggs; 80g frozen peas; 100g Greek yogurt; 1 small garlic clove, grated; 1 tsp oil; 1/2 tsp smoked paprika; 1/4 tsp salt; black pepper; 1 tsp lemon juice.
-1. Stir yogurt, garlic, half the paprika, a pinch of salt and lemon into a sauce (1 min).
-2. Heat a pan on medium-high. Toast bread dry 1 min per side until crisp and golden; plate it (2 min).
-3. Add oil and frozen peas. Cook 3 min, shaking twice, until bright, hot and blistered at the edges. Tip onto toast.
-4. Lower heat to medium-low. Crack in eggs, season, cook 2 min until whites set but yolks stay soft and glossy. Slide over peas.
-5. Spoon yogurt sauce over, dust with remaining paprika, eat at once while toast is crisp under warm peas and eggs.
-Protein: about 34g per serving (eggs 18g, yogurt 10g, peas 4g, bread 2g). Cold tangy yogurt against hot sweet peas makes it taste like breakfast, not homework."""
+ENTRY = """Crackle-Lace Eggs, Pea-Pop Toast
+Serves 1, 10 min, one nonstick pan.
+Need: 1 thick slice bread; 3 eggs; 40g grated cheddar; 80g frozen peas; 100g Greek yogurt; butter, lemon juice 1 tsp each; 1/2 garlic clove grated; 1/2 tsp paprika; 1 spring onion sliced; salt 1/4 tsp; pepper 1/8 tsp.
+1. Pan on medium. Stir yogurt, garlic, lemon, half the salt, pepper. Keep cold.
+2. Toast bread dry, 1 min a side, till crisp; grate cheddar meanwhile. Plate.
+3. Melt half the butter; peas in with half the remaining salt, 2 min until bright, blistered. Onto toast.
+4. Scatter cheddar thin, toast-size; 90 sec until bubbling slows, edges golden-lacy.
+5. Lower heat; crack eggs onto lace, rest of salt, cover (lid/plate) 2 min: whites set, yolks wobble. Spatula-lift onto peas.
+6. Melt rest of butter with paprika, 20 sec to brick-red; over yolks. Yogurt beside lace, spring onion over. Eat at once.
+Protein: 46g (eggs 18g, yogurt 10g, cheddar 10g, peas 4g, bread 4g). Crackle, sweet peas, runny yolk, cold tang."""
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
