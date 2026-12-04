@@ -21,6 +21,8 @@ Ingredients
 Protein: eggs 18g + cheddar 10g + yogurt 10g + bread 7g + peas 4g = 49g. Crackle, cool tang."""
 
 def main() -> None:
+    if not 1 <= len(ENTRY) <= 1000 or not ENTRY.strip():
+        raise ValueError("entry must be 1-1000 characters, not only whitespace")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
