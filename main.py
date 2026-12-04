@@ -1,15 +1,24 @@
 import os
 
-ENTRY = """Crackle-Lace Eggs, Pea-Pop Toast
-Serves 1, 10 min, one nonstick pan.
-Need: 1 thick slice bread; 3 eggs; 40g grated cheddar; 80g frozen peas; 100g Greek yogurt; butter, lemon juice 1 tsp each; 1/2 garlic clove grated; 1/2 tsp paprika; 1 spring onion sliced; salt 1/4 tsp; pepper 1/8 tsp.
-1. Pan on medium. Stir yogurt, garlic, lemon, half the salt, pepper. Keep cold.
-2. Toast bread dry, 1 min a side, till crisp; grate cheddar meanwhile. Plate.
-3. Melt half the butter; peas in with half the remaining salt, 2 min until bright, blistered. Onto toast.
-4. Scatter cheddar thin, toast-size; 90 sec until bubbling slows, edges golden-lacy.
-5. Lower heat; crack eggs onto lace, rest of salt, cover (lid/plate) 2 min: whites set, yolks wobble. Spatula-lift onto peas.
-6. Melt rest of butter with paprika, 20 sec to brick-red; over yolks. Yogurt beside lace, spring onion over. Eat at once.
-Protein: 46g (eggs 18g, yogurt 10g, cheddar 10g, peas 4g, bread 4g). Crackle, sweet peas, runny yolk, cold tang."""
+ENTRY = """Crackle-Fold Power Toasts
+Serves 1 · 9 min · 1 pan · 49g protein
+
+Ingredients
+- 3 large eggs
+- 2 wholemeal bread slices
+- 40g cheddar, grated
+- 100g Greek yogurt
+- 80g frozen peas
+- 2 tsp butter
+- 1/2 tsp each garlic powder, smoked paprika
+- 1/4 tsp each chilli flakes, salt, pepper
+
+1. Kettle on; cover peas in a mug with boiling water, 2 min. Meanwhile whisk eggs, salt and pepper; stir yogurt, garlic powder, half the paprika; grate cheddar. Drain peas.
+2. Melt 1 tsp butter, non-stick pan, medium-high, 30 sec till foaming. Toast bread 1 min a side till golden; plate.
+3. Scatter cheddar toast-wide; 45 sec till bubbling, edges golden. Spread yogurt on toast meanwhile. Pour in eggs on low, add peas, leave 30 sec, fold 60 sec to soft ribbons over crisp lace.
+4. Push eggs aside; melt rest of butter and paprika 15 sec till brick-red; spoon over. Slide onto toasts, chilli flakes on top, eat at once.
+
+Protein: eggs 18g + cheddar 10g + yogurt 10g + bread 7g + peas 4g = 49g. Crackle, cool tang."""
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
